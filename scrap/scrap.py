@@ -12,7 +12,7 @@ example_source_id = 'arbitrary_string'
 minimum_allowed_bt = 1262304000000000  # 00:00 January 1, 2010 GMT
 example_file_path = '/path/to/audio.wav'
 
-example_jwt = 'eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2Nlc3NMZXZlbHMiOlsiYWRtaW4iLCJ1c2VyIl0sImFjY291bnQiOiJhbmFsb2dkZXZpY2VzIiwiZW1haWwiOiJzdGV2ZS5oZXJ6b2dAb3Rvc2Vuc2UuY29tIiwiaWF0IjoxNTcxMzM0ODg1LCJleHAiOjE2MDI4OTI0ODV9.YSv3iX3Uai88knxSgvXlJ7k-BxwoVERsnPqoGGr86YTxnLkrGHHsgALSnX_3VPGKqbRWgSMU8OP5zZERlgm6d5vsxE5A1mQknIi49MKIsy_jXljqaIFiCGPmogcy9n4DgiHnlShLsOGy4Sz5QFQ1NE1LLkrVW-q0YxTduEzqDp9AP-RNAImtF-bGLP536zgEvaae8O7SyFmc0Jz8fJmEURyqaNtsLsOrB-m4-zk2fOvwCqlbadrPdKFHN1dBJypK3hwtZUwgoyUPH3jrV4HF8R3Dn61_Bcoi2PzQ8686fodhpD4Ymu7S6qrDopEZp0DDhNo0j5AtaL0qNK_diDXejg'
+example_jwt = '<your token>'
 
 authorization = 'Bearer {}'.format(example_jwt)
 
